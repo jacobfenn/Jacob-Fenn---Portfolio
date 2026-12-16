@@ -190,7 +190,6 @@ main section[id] { scroll-margin-top: 84px; }
 .video-card-feature .video-caption h2, .video-card-feature .video-caption h3 { font-size: 32px; }
 
 .school-section { padding-top: 93px; padding-bottom: 110px; }
-.school-section > .section-kicker { margin-bottom: 20px; }
 .school-content h2 { margin-bottom: 20px; }
 .school-intro { max-width: 550px; margin: 15px 0 36px; color: var(--muted); font-size: 15px; line-height: 1.8; }
 .project-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
@@ -365,7 +364,6 @@ main section[id] { scroll-margin-top: 84px; }
   .video-card-feature .video-caption h2, .video-card-feature .video-caption h3 { font-size: 29px; }
   .video-caption > p { max-width: 150px; margin: 13px 0 0; font-size: 9px; }
   .school-section { display: block; padding-top: 77px; padding-bottom: 82px; }
-  .school-section > .section-kicker { margin-bottom: 25px; }
   .school-content h1, .school-content h2 { margin-bottom: 14px; }
   .school-intro { max-width: 400px; margin-bottom: 25px; font-size: 14px; }
   .project-grid { gap: 10px; }
