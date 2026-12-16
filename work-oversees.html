@@ -2,20 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oversees — Jacob Fenn</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+  <title>Oversees — Jacob Fenn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="wordmark" href="index.html" aria-label="Jacob Fenn, home">JF<span>.</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></button>
     <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a><a href="about.html">About Me</a><a href="school-work.html" aria-current="page">Work Samples</a><a href="resume.html">Résumé</a><a href="contact.html">Contact Me</a>
+      <a href="index.html">Home</a><a href="about.html">About Me</a>
+      <details class="work-menu">
+        <summary>Work Samples</summary>
+        <div class="work-menu-links">
+          <a href="school-work.html">All Work Samples</a>
+          <a href="work-oversees.html" aria-current="page">Oversees</a>
+          <a href="work-celsius.html">Celsius</a>
+          <a href="work-liquid-death.html">Liquid Death</a>
+          <a href="work-music-video.html">Music Video</a>
+        </div>
+      </details>
+      <a href="resume.html">Résumé</a><a href="contact.html">Contact Me</a>
     </nav>
   </header>
   <main id="main">
     <section class="work-detail page-wrap">
       <div class="work-detail-heading"><div><p class="section-kicker">01 · Advertising</p><h1>Oversees</h1></div><p>Created in two class periods, this fictional product pitch introduced translation glasses that turn spoken foreign languages into live text. I focused on making the idea feel useful and appealing—and finding the right words to win the pitch.</p></div>
-      <img class="work-detail-image" src="assets/oversees/advertisement.jpg" alt="Oversees advertisement for AI smart glasses">
+      <a class="work-detail-image-link" href="assets/oversees/advertisement.jpg" target="_blank" rel="noreferrer" aria-label="Open the Oversees advertisement full size">
+        <img class="work-detail-image" src="assets/oversees/advertisement.jpg" alt="Oversees advertisement for AI smart glasses, with the headline See the world. Speak freely.">
+      </a>
+      <p class="work-detail-caption">Oversees · “See the world. Speak freely.” Select the image to view it full size.</p>
       <a class="work-detail-back" href="school-work.html">← Back to all work samples</a>
     </section>
   </main>

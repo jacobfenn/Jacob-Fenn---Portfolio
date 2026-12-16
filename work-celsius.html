@@ -2,23 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Celsius Campaign — Jacob Fenn</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+  <title>Celsius Campaign — Jacob Fenn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="wordmark" href="index.html" aria-label="Jacob Fenn, home">JF<span>.</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></button>
     <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a><a href="about.html">About Me</a><a href="school-work.html" aria-current="page">Work Samples</a><a href="resume.html">Résumé</a><a href="contact.html">Contact Me</a>
+      <a href="index.html">Home</a><a href="about.html">About Me</a>
+      <details class="work-menu">
+        <summary>Work Samples</summary>
+        <div class="work-menu-links">
+          <a href="school-work.html">All Work Samples</a>
+          <a href="work-oversees.html">Oversees</a>
+          <a href="work-celsius.html" aria-current="page">Celsius</a>
+          <a href="work-liquid-death.html">Liquid Death</a>
+          <a href="work-music-video.html">Music Video</a>
+        </div>
+      </details>
+      <a href="resume.html">Résumé</a><a href="contact.html">Contact Me</a>
     </nav>
   </header>
   <main id="main">
     <section class="work-detail page-wrap">
-      <div class="work-detail-heading"><div><p class="section-kicker">02 · Campaign strategy</p><h1>Celsius</h1></div><p>This brand and market analysis built an inclusivity-focused campaign to make Celsius feel relevant to a broader audience. The campaign objective was to grow sales 10% by 2025 by reaching a broader demographic.</p></div>
+      <div class="work-detail-heading"><div><p class="section-kicker">02 · Campaign strategy</p><h1>Fuel the Vibe with Celsius</h1></div><div><p>This brand and market analysis built an inclusivity-focused campaign to make Celsius feel relevant to a broader audience. “Fuel the Vibe: Ace the Test” and “Fuel the Vibe: Win the Race” bring the idea to life.</p><p>The campaign’s objective was to grow sales 10% by 2025 by reaching a broader demographic.</p></div></div>
       <div class="work-detail-gallery">
-        <img src="assets/celsius/campaign-cover.jpg" alt="Fuel the Vibe with Celsius campaign cover">
-        <img src="assets/celsius/digital-ad-examples.jpg" alt="Celsius digital campaign examples">
-        <img src="assets/celsius/print-ad-examples.jpg" alt="Celsius print campaign examples">
+        <figure><a href="assets/celsius/campaign-cover.jpg" target="_blank" rel="noreferrer"><img src="assets/celsius/campaign-cover.jpg" alt="Fuel the Vibe with Celsius campaign cover"></a><figcaption>Campaign direction</figcaption></figure>
+        <figure><a href="assets/celsius/digital-ad-examples.jpg" target="_blank" rel="noreferrer"><img src="assets/celsius/digital-ad-examples.jpg" alt="Celsius digital campaign examples for racing and fitness"></a><figcaption>Digital campaign</figcaption></figure>
+        <figure><a href="assets/celsius/print-ad-examples.jpg" target="_blank" rel="noreferrer"><img src="assets/celsius/print-ad-examples.jpg" alt="Celsius print campaign examples for students studying"></a><figcaption>Print campaign</figcaption></figure>
       </div>
       <a class="work-detail-back" href="school-work.html">← Back to all work samples</a>
     </section>
