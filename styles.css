@@ -161,12 +161,42 @@ main section[id] { scroll-margin-top: 84px; }
 .school-section { display: grid; grid-template-columns: 1.1fr 1.9fr; gap: 8%; padding-top: 112px; padding-bottom: 120px; }
 .school-section > .section-kicker { padding-top: 8px; }
 .school-content h2 { margin-bottom: 20px; }
-.school-intro { max-width: 490px; margin: 0 0 43px; color: var(--muted); font-size: 13px; line-height: 1.8; }
-.study-item { display: grid; grid-template-columns: 34px 1fr 20px; gap: 14px; align-items: start; padding: 20px 0; border-top: 1px solid var(--line); }
-.study-number { padding-top: 3px; color: var(--olive); font-size: 9px; }
-.study-item h3 { margin: 0 0 6px; font: 500 23px/1.1 var(--serif); }
-.study-item p { max-width: 500px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
-.study-mark { justify-self: end; color: var(--olive); font-size: 13px; }
+.school-intro { max-width: 300px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.project-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.project-card { display: flex; min-height: 250px; flex-direction: column; padding: 23px; background: var(--white); }
+.project-meta { display: flex; justify-content: space-between; gap: 12px; color: var(--olive); font-size: 8px; font-weight: 500; letter-spacing: .1em; line-height: 1.5; text-transform: uppercase; }
+.project-card h3 { margin: 28px 0 11px; font: 500 27px/1 var(--serif); letter-spacing: -.02em; }
+.project-card p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.8; }
+.project-card p + p { margin-top: 12px; }
+.project-card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 30px; }
+.project-copy { display: flex; flex-direction: column; }
+.project-visual { min-width: 0; margin: 0; align-self: center; }
+.project-visual a { display: block; overflow: hidden; background: #292720; }
+.project-visual img { display: block; width: 100%; max-height: 540px; object-fit: contain; transition: transform 450ms ease; }
+.project-visual a:hover img { transform: scale(1.015); }
+.project-visual a:focus-visible, .project-gallery a:focus-visible, .project-video-preview:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+.project-visual figcaption { padding-top: 7px; color: var(--olive); font-size: 8px; letter-spacing: .08em; text-transform: uppercase; }
+.project-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: center; gap: 12px; }
+.project-gallery figure { min-width: 0; margin: 0; }
+.project-gallery a { display: block; overflow: hidden; background: var(--sand); }
+.project-gallery img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 450ms ease; }
+.project-gallery a:hover img { transform: scale(1.025); }
+.project-gallery figcaption { padding-top: 6px; color: var(--olive); font-size: 7px; letter-spacing: .08em; line-height: 1.5; text-transform: uppercase; }
+.project-gallery-celsius { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-samples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: center; gap: 12px; }
+.project-samples figure { min-width: 0; margin: 0; }
+.project-samples a { display: block; overflow: hidden; background: var(--sand); }
+.project-samples img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: transform 450ms ease; }
+.project-samples a:hover img { transform: scale(1.025); }
+.project-samples a:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+.project-samples figcaption { padding-top: 6px; color: var(--olive); font-size: 7px; letter-spacing: .08em; line-height: 1.5; text-transform: uppercase; }
+.project-video-preview { position: relative; display: block; align-self: center; overflow: hidden; background: #171714; }
+.project-video-preview img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 450ms ease; }
+.project-video-preview:hover img { transform: scale(1.025); }
+.project-video-preview span { position: absolute; top: 50%; left: 50%; display: grid; width: 50px; height: 50px; place-items: center; padding-left: 3px; transform: translate(-50%, -50%); border: 1px solid #ffffffa8; border-radius: 50%; background: #26251fbd; color: #fff; font-size: 15px; }
+.project-link { display: inline-flex; width: fit-content; align-items: center; gap: 12px; margin-top: auto; padding-top: 20px; color: var(--olive); font-size: 10px; }
+.project-link span { font-size: 14px; }
+.project-link:focus-visible { outline: 2px solid var(--olive); outline-offset: 4px; }
 
 .resume-section { padding: 93px 0 110px; background: var(--white); }
 .resume-heading { margin-bottom: 43px; }
@@ -218,6 +248,13 @@ main section[id] { scroll-margin-top: 84px; }
   .video-caption { flex-direction: column; gap: 3px; }
   .video-caption > p { margin-top: 3px; }
   .school-section { grid-template-columns: .65fr 1.35fr; gap: 5%; }
+  .project-grid { grid-template-columns: 1fr; }
+  .project-card-wide { grid-template-columns: 1fr; gap: 22px; }
+  .project-samples { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .project-gallery-celsius { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project-card { min-height: auto; }
+  .project-card h3 { margin-top: 22px; }
+  .project-link { margin-top: 20px; }
   .resume-layout { grid-template-columns: 1.3fr .8fr; gap: 6%; }
   .resume-item { grid-template-columns: 82px 1fr; gap: 12px; }
   .site-footer { padding-right: 5%; padding-left: 5%; }
@@ -263,10 +300,11 @@ main section[id] { scroll-margin-top: 84px; }
   .school-section { display: block; padding-top: 77px; padding-bottom: 82px; }
   .school-section > .section-kicker { margin-bottom: 25px; }
   .school-content h2 { margin-bottom: 14px; }
-  .school-intro { margin-bottom: 31px; font-size: 12px; }
-  .study-item { grid-template-columns: 25px 1fr 16px; gap: 10px; padding: 17px 0; }
-  .study-item h3 { font-size: 21px; }
-  .study-item p { font-size: 10px; }
+  .school-intro { max-width: 400px; margin-bottom: 25px; font-size: 12px; }
+  .project-grid { gap: 10px; }
+  .project-card { padding: 19px; }
+  .project-samples { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .project-card h3 { font-size: 25px; }
   .resume-section { padding: 74px 0 80px; }
   .resume-heading { gap: 22px; margin-bottom: 30px; }
   .resume-layout { grid-template-columns: 1fr; gap: 35px; }
